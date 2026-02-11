@@ -1,0 +1,5 @@
+dist/
+node_modules/
+tailwindcss
+tailwindcss-*
+.DS_Store
